@@ -1,3 +1,11 @@
+## 16.0.2+fork.flutter-3.44
+
+* Flutter 3.44 compatibility: remove the vendored `_extendSelectionByPage` method and
+  its `ExtendSelectionByPageIntent` action binding from `src/official/widgets/editable_text.dart`.
+  Flutter 3.44 removed `ExtendSelectionByPageIntent` from the framework, which broke the build.
+  Mirrors upstream PR fluttercandies/extended_text_field#272 (unmerged at time of fork).
+  Only effect: Page-Up/Page-Down no longer *extends* a selection inside the field.
+
 ## 16.0.2
 
 * Fix issue that the caret offset is not right after pinyin(composing) is completed on windows desktop(#255) 
