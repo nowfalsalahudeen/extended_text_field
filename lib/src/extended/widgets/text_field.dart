@@ -3,8 +3,8 @@ import 'dart:collection';
 import 'dart:math' as math;
 import 'dart:ui' as ui;
 
-import 'package:extended_text_field/src/extended/cupertino/spell_check_suggestions_toolbar.dart';
-import 'package:extended_text_field/src/extended/material/spell_check_suggestions_toolbar.dart';
+import 'package:nf_extended_text_field/src/extended/cupertino/spell_check_suggestions_toolbar.dart';
+import 'package:nf_extended_text_field/src/extended/material/spell_check_suggestions_toolbar.dart';
 import 'package:extended_text_library/extended_text_library.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
@@ -14,17 +14,17 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
 
-part 'package:extended_text_field/src/extended/rendering/editable.dart';
-part 'package:extended_text_field/src/extended/widgets/editable_text.dart';
-part 'package:extended_text_field/src/extended/widgets/spell_check.dart';
-part 'package:extended_text_field/src/extended/widgets/text_selection.dart';
-part 'package:extended_text_field/src/extended/material/selectable_text.dart';
-part 'package:extended_text_field/src/official/rendering/editable.dart';
-part 'package:extended_text_field/src/official/widgets/editable_text.dart';
-part 'package:extended_text_field/src/official/widgets/text_field.dart';
-part 'package:extended_text_field/src/official/widgets/text_selection.dart';
-part 'package:extended_text_field/src/official/widgets/spell_check.dart';
-part 'package:extended_text_field/src/official/material/selectable_text.dart';
+part 'package:nf_extended_text_field/src/extended/rendering/editable.dart';
+part 'package:nf_extended_text_field/src/extended/widgets/editable_text.dart';
+part 'package:nf_extended_text_field/src/extended/widgets/spell_check.dart';
+part 'package:nf_extended_text_field/src/extended/widgets/text_selection.dart';
+part 'package:nf_extended_text_field/src/extended/material/selectable_text.dart';
+part 'package:nf_extended_text_field/src/official/rendering/editable.dart';
+part 'package:nf_extended_text_field/src/official/widgets/editable_text.dart';
+part 'package:nf_extended_text_field/src/official/widgets/text_field.dart';
+part 'package:nf_extended_text_field/src/official/widgets/text_selection.dart';
+part 'package:nf_extended_text_field/src/official/widgets/spell_check.dart';
+part 'package:nf_extended_text_field/src/official/material/selectable_text.dart';
 
 class ExtendedTextField extends _TextField {
   const ExtendedTextField({

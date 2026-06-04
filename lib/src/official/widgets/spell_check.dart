@@ -1,4 +1,4 @@
-part of 'package:extended_text_field/src/extended/widgets/text_field.dart';
+part of 'package:nf_extended_text_field/src/extended/widgets/text_field.dart';
 
 /// [SpellCheckConfiguration]
 /// Controls how spell check is performed for text input.

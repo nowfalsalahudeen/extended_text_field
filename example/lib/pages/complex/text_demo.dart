@@ -10,7 +10,7 @@ import 'package:extended_image/extended_image.dart';
 import 'package:extended_keyboard/extended_keyboard.dart';
 import 'package:extended_list/extended_list.dart';
 import 'package:extended_text/extended_text.dart';
-import 'package:extended_text_field/extended_text_field.dart';
+import 'package:nf_extended_text_field/nf_extended_text_field.dart';
 import 'package:ff_annotation_route_library/ff_annotation_route_library.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';

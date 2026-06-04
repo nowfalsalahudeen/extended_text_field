@@ -1,4 +1,4 @@
-part of 'package:extended_text_field/src/extended/widgets/text_field.dart';
+part of 'package:nf_extended_text_field/src/extended/widgets/text_field.dart';
 
 /// [SpellCheckConfiguration]
 class ExtendedSpellCheckConfiguration extends _SpellCheckConfiguration {

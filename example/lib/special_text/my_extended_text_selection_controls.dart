@@ -1,5 +1,5 @@
 import 'dart:math' as math;
-import 'package:extended_text_field/extended_text_field.dart';
+import 'package:nf_extended_text_field/nf_extended_text_field.dart';
 
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';

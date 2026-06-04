@@ -1,4 +1,4 @@
-library extended_text_field;
+library nf_extended_text_field;
 
 export 'package:extended_text_library/extended_text_library.dart';
 

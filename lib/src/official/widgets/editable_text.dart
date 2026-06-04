@@ -1,6 +1,6 @@
 // ignore_for_file: unused_field
 
-part of 'package:extended_text_field/src/extended/widgets/text_field.dart';
+part of 'package:nf_extended_text_field/src/extended/widgets/text_field.dart';
 
 // Signature for a function that determines the target location of the given
 // [TextPosition] after applying the given [TextBoundary].

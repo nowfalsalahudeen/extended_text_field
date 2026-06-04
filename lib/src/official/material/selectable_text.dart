@@ -4,7 +4,7 @@
 
 // ignore_for_file: overridden_fields
 
-part of 'package:extended_text_field/src/extended/widgets/text_field.dart';
+part of 'package:nf_extended_text_field/src/extended/widgets/text_field.dart';
 
 // Examples can assume:
 // late BuildContext context;
